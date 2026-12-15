@@ -1,0 +1,6 @@
+.env
+wp-content/uploads/
+wp-content/plugins/*
+!wp-content/plugins/dev-news-core/
+wp-content/themes/*
+!wp-content/themes/dev-news-headless/
